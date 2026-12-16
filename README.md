@@ -105,3 +105,4 @@
 - <img src="https://www.worldometers.info/img/flags/us-flag.gif" title="United States" height="14px" width="25px" style="border-radius:3px"> [Alex Coven](https://www.alexcoven.com/)
 - <img src="https://www.worldometers.info/img/flags/us-flag.gif" title="United States" height="14px" width="25px" style="border-radius:3px"> [Brad Frost](https://bradfrost.com/)
 - <img src="https://www.worldometers.info/img/flags/gg-flag.gif" title="Georgia" height="14px" width="25px" style="border-radius:3px"> [Oleg Vishnevsky](https://lovelyfriendly.com/)
+- <img src="https://www.worldometers.info/img/flags/ri-flag.gif" title="Serbia" height="14px" width="25px" style="border-radius:3px"> [Egor Galiy](https://egor.digital/)
