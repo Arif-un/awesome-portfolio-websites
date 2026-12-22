@@ -94,6 +94,7 @@
 - <img src="https://www.worldometers.info/img/flags/ch-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [Elliot Hu](https://elliothu.me/)
 
 - <img src="https://www.worldometers.info/img/flags/cn-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [lorde](https://ailorde.com/)
+- <img src="https://www.worldometers.info/img/flags/in-flag.gif" title="India" height="14px" width="25px" style="border-radius:3px"> [Vijay Goswami](https://vijaygoswami.com/)
 
 ## 🎨 Designers
 
