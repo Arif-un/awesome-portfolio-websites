@@ -95,6 +95,8 @@
 
 - <img src="https://www.worldometers.info/img/flags/cn-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [lorde](https://ailorde.com/)
 
+- <img src="https://www.worldometers.info/img/flags/id-flag.gif" title="Indonesia" height="14px" width="25px" style="border-radius:3px"> [Muhammad Dian](https://yanstd.dev/)
+
 ## 🎨 Designers
 
 - <img src="https://www.worldometers.info/img/flags/th-flag.gif" title="Thailand" height="14px" width="25px" style="border-radius:3px"> ~~~~[Nadia](https://nadiaux.design/)~~~~
